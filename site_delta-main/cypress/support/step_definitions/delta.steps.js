@@ -37,6 +37,6 @@ Quando("aciona a opção de Contato e preecha os campos", () => {
   
 });
 
-Entao("o sistema ira redirecionar para as telas desejadas", () => {
-  
+Entao("o usuário envia o formulário", () => {
+  cy.get('.elementor-field-type-submit > .elementor-button').click();
 });
